@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    border: 0;
+   
+}
+
+.outer {
+    margin: 20px 20px 20px 20px;
+    height: 250px;
+    width: 1225px;
+    background-image: url("packing_image.jpg");
+    background-size: cover; 
+    background-position: center; 
+    text-align: left;
+    
+}
+
+h1 {
+    height: 50px;
+    width: 1000px;
+    font-weight: bold;
+    padding-left: 500px;
+    color: #0b0b0b;
+    padding-top: 5px;
+    text-shadow: 0 0 5px rgb(250, 203, 180),
+                 0 0 25px rgb(243, 192, 138),
+                 0 0 50px rgb(245, 215, 150),
+                 0 0 75px rgb(243, 198, 147),
+                 0 0 100px rgb(248, 223, 186);
+    position: absolute;
+    animation: wobble 2s linear infinite;
+    
+}
+
+.content{
+    margin-left: 20px;
+    font-size: medium;   
+    background-color: rgb(246, 228, 195);
+    margin-left:20px;
+    padding: 30px;
+    font-weight: 500;
+}
+.main{
+    background-color: rgb(247, 233, 204);
+    margin: 0px 20px 0px 20px;
+}
+

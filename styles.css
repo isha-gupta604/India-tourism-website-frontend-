@@ -1,0 +1,503 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family:'Times New Roman', Times, serif;
+    border: border-box; 
+ }
+body{
+   background-color: whitesmoke;
+}
+ .navbar {
+     height: 100px;
+     background-color: #023047;
+     color: rgb(251, 248, 248);
+     display: flex;
+     align-items : center;
+     justify-content:space-evenly;
+    position: sticky;
+    top: 0;
+ }
+ .nav-logo {
+     height: 50px;
+     width: 100px;
+     margin-bottom: 50px;
+ }
+ .logo {
+     background-image: url("logo.png");
+     background-size:cover;
+     height: 100px;
+     width: 100px;
+     border-radius: 50%;
+ }
+ #map {
+    height:50px;
+    width:100px;
+    margin-top: 25px ;
+ }
+ .IB {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2rem;    
+    margin-right: 225px;
+    color: rgb(248, 244, 244);
+ }
+ a {
+    text-decoration: none;
+    color:rgb(249, 246, 246);
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+ }
+.border {
+    border: 2px solid transparent;
+}
+.border:hover {
+    border: 2px solid rgb(237, 232, 232);
+}
+.tag {
+    height:20px;
+    width:100%;
+    background-color: #007EA7;
+    color: white ;
+}
+.sb {
+    height: 50px;
+    width: 100px;
+}
+.main_section_image{
+    height: 600px;
+    width: 400px;
+   display: block;
+}
+.img1{
+    height:150px;
+    width:300px;
+    background-image: url("index_img1.jpg");
+    background-size: cover;
+    margin-top:50px ;
+    margin-left:60px;
+    box-shadow: 0px 0px 30px rgb(110, 109, 109);
+}
+.img2{
+    height:150px;
+    width:300px;
+    background-image: url("index_img2.jpg");
+    background-size: cover;
+    margin-top:5px ;
+    margin-left:60px;
+    box-shadow: 0px 0px 30px rgb(95, 94, 94);
+}
+.img3{
+    height:150px;
+    width:300px;
+    background-image: url("index_img3.jpg");
+    background-size: cover;
+    margin-top:5px ;
+    margin-left:60px;
+    box-shadow: 0px 0px 30px rgb(85, 84, 84);
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-image: url("index_img3.jpg");
+    background-size: cover;
+    filter: blur(2px); */
+}
+
+.exp{
+    height: 100px;
+    color: #fb8500;
+    margin-left: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+.region{
+    margin-top: 10px;
+    margin-left: 30px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: rgb(12, 12, 13);
+}
+.button{
+    height:200px;
+    width:500px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 20px;
+}
+.bg_img:hover {
+    transform: scale(1.05); /* Slightly enlarge the button */
+}
+.button_upper{
+    display: flex;
+    padding: 10px;
+}
+
+.button_lower{
+    display: flex;
+    padding: 10px;
+}
+.bg_img{
+    height: 100px;
+    width: 150px;
+    font-weight: 900;
+    color: white;
+}
+#N{
+   background-image: url("north_button.jpeg"); 
+   background-size: cover;
+   background-position: center;
+   border: none;
+   box-shadow: 0px 0px 30px gray;
+   text-shadow: 2px 2px 5px rgb(11, 11, 11);
+   margin-right: 10px;
+}
+#C{
+    background-image: url("central_india_\ button.jpg");
+    background-size: cover;
+    background-position: center;
+    border: none;
+    box-shadow: 0px 0px 30px gray;
+    text-shadow: 2px 2px 5px rgb(11, 11, 11);
+    margin-right: 10px;
+}
+#S{
+    background-image: url("south_button.jpg");
+    background-size: cover;
+    background-position: center;
+    border: none;
+    box-shadow: 0px 0px 30px gray;
+    text-shadow: 2px 2px 5px rgb(11, 11, 11);
+    margin-right: 10px;
+}
+#E{
+    background-image: url("east_button.jpeg");
+    background-size: cover;
+    background-position: center;
+    border: none;
+    box-shadow: 0px 0px 30px gray;
+    text-shadow: 2px 2px 5px rgb(11, 11, 11);
+    margin-right: 10px;
+}
+#W{
+    background-image: url("west_button.jpg");
+    background-size: cover;
+    background-position: center;
+    border: none;
+    box-shadow: 0px 0px 30px gray;
+    text-shadow: 2px 2px 5px rgb(11, 11, 11);
+    margin-right: 10px;
+}
+/*box-2*/
+.trending{
+    height:400px;
+   
+}
+.t_img{
+    height: 200px;
+    width:350px;
+    box-shadow: 0px 0px 30px gray;
+    padding: 5px;
+    margin: 5px;
+}
+.t_img:hover{
+    height: 210px;
+    width: 370px;
+    border-radius: 40px;
+}
+.img_container{
+    height: 200px;
+    width: 1500px;
+    display: flex;
+    justify-content:space-evenly;
+    margin: 10px; 
+}
+#ban{
+    background-image: url("t_banaras.jpg");
+    background-size: cover;
+}
+#him{
+    background-image: url("t_himanchal.webp");
+    background-size: cover;
+}
+#raj{
+    background-image: url("t_rajasthan.jpg");
+    background-size: cover;
+}
+#mys{
+    background-image: url("t_mysore.jpeg");
+    background-size: cover;
+}
+#leld{
+    background-image: url("t_lehladakh.jpeg");
+    background-size: cover;
+}
+.h1{
+    margin:10px;
+    padding-left:10px;
+}
+.trend_head a{
+    color: black;
+    margin-left: 1420px;
+    margin-top: 13px;
+}
+.trend_head i{
+    color: black;
+    margin-left: 1430px;
+    margin-bottom: 8px;
+}
+/*box-3*/
+.h_by_int{
+    height:400px;
+    width: 100%; 
+}
+#beach{
+    background-image: url("h_beach.avif");
+    background-size: cover;
+}
+#hill{
+    background-image: url("h_hill\ station.webp");
+    background-size: cover;
+}
+#np{
+    background-image: url("h_national__park.jpeg");
+    background-size: cover;
+}
+#pilgrimage{
+    background-image: url("h_pilgrimage.jpg");
+    background-size: cover;
+}
+#train{
+    background-image: url("h_train.jpeg");
+    background-size: cover;
+}
+/*box-4*/
+.weekend_plans{
+    height:400px;
+    width: 100%;
+}
+.text{
+    color: black;
+    width: 1700x;
+    height: 15px;
+    display: flex;
+    flex-wrap:wrap;
+}
+#ahme{
+    background-image: url("w_ahemebad.jpg");
+    background-size: cover;
+}
+#bang{
+    background-image: url("w_banglore.jpg");
+    background-size: cover;
+}
+#chen{
+    background-image: url("w_chennai.jpg");
+    background-size: cover;
+}
+#del{
+    background-image: url("w_delhi.jpg");
+    background-size: cover;
+}
+#jai{
+    background-image: url("w_jaipur.jpg");
+    background-size: cover;
+}
+
+
+/*box-5*/
+.personalies{
+    height:500px;
+    width: 100%;
+}
+#shakti52{
+    background-image: url("p_shaktipeeth.jpeg");
+    background-size: cover;
+}
+#chota4{
+    background-image: url("p_chota.webp");
+    background-size: cover;
+}
+#chaar{
+    background-image: url("p_dodhamyatra.jpg");
+    background-size: cover;
+}
+#jyoti12{
+    background-image: url("");
+    background-size: cover;
+}
+#vaish{
+    background-image: url("p_vaishnodevi.png");
+    background-size: cover;
+}
+/*box-6*/
+.card-container {
+    perspective: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px;
+}
+
+.card {
+    width: 300px;
+    height: 200px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.3s;
+    padding: 5px;
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    width:300px;
+    height: 200px;
+    backface-visibility: hidden;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+}
+
+.card-front {
+    background-color: #ffffff;
+    background-size: cover;
+    height: 300px;
+    width:300px;
+}
+
+.card-back {
+    background-color: #fb8500;
+    color: white;
+    transform: rotateY(180deg);
+}
+.card p{
+    color: black;
+    font-size: 1rem;
+
+}
+.card:hover{
+    transform: rotateY(180deg);
+}
+/*box-7*/
+.b_container{
+    padding: 40px;
+    height:500px ;
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-evenly;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.25rem;
+}
+.one{
+height: 500px;
+width: 600px;
+margin-left: 10px;
+background-color:#ffb703;
+border-radius: 10px;
+}
+.two{
+    height: 500px;
+    width: 600px;
+    margin-left: 50px;
+    background-color:#ffb703;
+    border-radius: 10px;
+}
+.three{
+    height:500px;
+    width:600px;
+    margin-left: 50px;
+    background-color:#ffb703;
+    border-radius: 10px;
+}
+
+.four{
+    height: 500px;
+    width:600px;
+    margin-left: 50px;
+    background-color:#ffb703;
+    border-radius:10px;
+}
+.b_container p{
+   text-align: center;
+   font-weight: 600;
+   color: #ffffff;
+   padding: 5px 5px 5px 5px;
+}
+.b_container h1{
+    text-align: center;
+    margin-top:20px;
+}
+.b_container i{
+    margin-top: 30px;
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+}
+.checklist{
+    padding-top: 20px;
+    height: 200px;
+    background-color:#8ecae6;
+    color: #090909;
+    text-align: center;
+}
+.checklist h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.7rem;
+}
+.foot-panel1{
+    background-color: #219ebc;
+    color: white;
+    height:50px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+}
+.foot-panel2{
+    background-color: #023047;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+ul p{
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+.foot-panel3{
+    background-color: #023047;
+    color: white;
+    border-top: 0.5px solid white;
+    height:60px;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.foot-logo{
+    font-size: 1.7rem;
+}
+.foot_button{
+    background-color:#023047 ;
+}
+.foot-panel4{
+    height: 40px;
+    background-color: #0F1111;
+    font-size:0.8rem;
+    color: #dddddd;
+    text-align: center;  
+    padding-top: 35px; 
+}
+
